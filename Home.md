@@ -1,6 +1,9 @@
 Welcome to the **Faker.js** wiki!
 
-[**Issue #1 here**](https://github.com/chffUA/faker.js/wiki/E.164-phone-number-formats) -- **Issue #2 here** -- **List of considered issues here**
+[**Issue #1 here**](https://github.com/chffUA/faker.js/wiki/E.164-phone-number-formats) -- [**Issue #2 here**](https://github.com/chffUA/faker.js/wiki/Image-providers) -- [**List of considered issues here**](https://github.com/chffUA/faker.js/wiki/Considered-issues)
+
+- Carlos Ferreira up208109183
+- Emanuel Moreira up201809185
 
 -----
 
@@ -24,7 +27,7 @@ This library is very useful for application testing (automatic creation of uniqu
 
 **What are the technologies involved?** 
 
-The library is written in JavaScript for Node.js, with no other dependencies. It can be used by any Node.js application. The API version can be accessed through the URL http://faker.hook.io.
+The library is written in JavaScript for Node.js, with no other dependencies. It can be used by any Node.js application. The API version can be accessed through the URL **http://faker.hook.io**.
 
 **Is the project in a development phase or maintenance/evolution phase?**
 
@@ -37,3 +40,7 @@ As of March 15th 2019, there are 145 open issues listed on the GitHub repository
 **Notes**
 
 We used the code present in the master branch of the official Faker.js GitHub repository, as it is more up-to-date and has implemented more features and bug fixes than the npm module version.
+
+**Issues**
+
+[**Issue #1 here**](https://github.com/chffUA/faker.js/wiki/E.164-phone-number-formats) -- [**Issue #2 here**](https://github.com/chffUA/faker.js/wiki/Image-providers) -- [**List of considered issues here**](https://github.com/chffUA/faker.js/wiki/Considered-issues)
