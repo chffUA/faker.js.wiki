@@ -1,5 +1,7 @@
 Welcome to the **Faker.js** wiki!
 
+[**Issue #1 here**](https://github.com/chffUA/faker.js/wiki/E.164-phone-number-formats) -- **Issue #2 here** -- **List of considered issues here**
+
 -----
 
 # Introduction
