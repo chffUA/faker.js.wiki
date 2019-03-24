@@ -60,4 +60,4 @@ The next code snippet shows the end result of our fix, using the United States l
 
 ## Pull request
 
-todo
+[**Available here.**](https://github.com/Marak/faker.js/pull/763)
