@@ -50,7 +50,7 @@ The Phone module implements a few extra functions, which can be directly called 
 
 ![](https://i.imgur.com/MoDMHCN.png)
 
-Some other tiny code changes were necessary in order to fully implement this feature. We only implemented this feature for some locales (**en_GB**, **en_US**, **pt_PT**, **pt_BR** and **es**), as we believe that at this stage the implementation of the feature for each locale would be trivial (add one line of code to phone_number/index.js and a list of phone formats for that country) but very time-consuming (over 40 locales).
+Some other tiny code changes were necessary in order to fully implement this feature. We only implemented this feature for some locales (**en_GB**, **en_US**, **pt_PT**, **pt_BR** and **es**), as we believe that at this stage the implementation of the feature for each locale would be trivial (add one line of code to phone_number/index.js and a list of phone formats for that country) but very time-consuming (over 40 locales). This is also the reason why the pull request may fail automated testing.
 
 This fix also solved [**another minor bug that was somewhat related to phone number generation**](https://github.com/Marak/faker.js/issues/675).
 
