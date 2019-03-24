@@ -64,4 +64,4 @@ A few more small code changes were made for completeness and consistency. With o
 
 ## Pull request
 
-todo
+[**Available here.**](https://github.com/Marak/faker.js/pull/764)
