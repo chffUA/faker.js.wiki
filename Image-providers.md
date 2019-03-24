@@ -6,7 +6,7 @@ The second issue was also [**a feature request, related to random image provider
 
 The library can generate links to an image provider, based on a width, height and image category provided by the user (or default values, if none is provided). The websites themselves are responsible for the generation of random images – Faker only creates links to them. This works as demonstrated below.
 
-![](https://i.imgur.com/qGCoX82.png)
+![](https://i.imgur.com/7FFtBfm.png)
 
 The module that contains the image generation functions is currently not working entirely as intended. Despite the library having two working image provider classes (**lib/image_providers/lorempixel.js** and **lib/image_providers/unsplash.js**), the Image module is hardcoded to work with Lorempixel, as seen below (line from **self.imageUrl( )** in **lib/image.js**).
 
@@ -60,7 +60,7 @@ The **imageUrl( )** function in the Image module now uses the active provider’
 
 A few more small code changes were made for completeness and consistency. With our fix, the Image module is now usable in the following way.
 
-![](https://i.imgur.com/Amw25NB.png)
+![](https://i.imgur.com/FhALvLH.png)
 
 ## Pull request
 
