@@ -54,9 +54,9 @@ Some other tiny code changes were necessary in order to fully implement this fea
 
 This fix also solved [**another minor bug that was somewhat related to phone number generation**](https://github.com/Marak/faker.js/issues/675).
 
-The next code snippet shows the end result of our fix, using the Portuguese locale.
+The next code snippet shows the end result of our fix, using the United States locale.
 
-![](https://i.imgur.com/GHN1l2l.png)
+![](https://i.imgur.com/lKh6P9T.png)
 
 ## Pull request
 
