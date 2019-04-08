@@ -29,7 +29,7 @@ As of April 8th 2019 there's:
 - 298 watchers;
 - 1,460 forks;
 - [**722,781 npm downloads**](https://www.npmjs.com/package/faker) in the week of April 1st 2019 - April 7th 2019;
-- 1,095 npm packages require faker.js.
+- 1,095 npm packages requiring faker.js.
 
 ## How important is it?
 
