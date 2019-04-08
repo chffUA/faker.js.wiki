@@ -9,38 +9,51 @@ Welcome to the **Faker.js** wiki!
 
 # Introduction
 
+![](https://raw.githubusercontent.com/Marak/faker.js/master/logo.png)
+
 Our chosen open-source project is Faker.js. Its official repository is available [**here**](https://github.com/Marak/faker.js).
 
 Faker.js is a JavaScript library that allows users to automatically generate large amounts of fake data, such as names, dates, cities, addresses, filler text and phone numbers. The library is available as both an API and npm module, and it supports over 40 different languages.
 
-**How alive is the project?**
+## How alive is the project?
 
- The master branch of Faker.js averages a large amount of commits per month, mostly related to test coverage improvements, feature requests and bug fixes. Despite no commits happening from November 2018 to March 2019, the owner of the repository is again evaluating pull requests and responding to issues. As of March 15th 2019, the most recent commit was on March 1st 2019 and the most recent response to an issue was on [**March 13th 2019**](https://github.com/Marak/faker.js/issues/761).
+The master branch of Faker.js averages a moderate amount of commits per month, mostly related to test coverage improvements, feature requests and bug fixes. Despite no commits happening from November 2018 to March 2019, the owner of the repository is again evaluating pull requests and responding to issues. 
 
-**How important is it?**
+As of April 8th 2019 there's: 
+- 993 commits from 152 contributors in the master branch; 
+- the most recent commit being on April 4th 2019;
+- the most recent closure of an issue being on [**April 6th 2019**](https://github.com/Marak/faker.js/issues/766);
+- 83 open and 320 closed pull requests. 188 pull requests have been merged;
+- 146 open and 218 closed issues;
+- 18,304 stars;
+- 298 watchers;
+- 1,460 forks;
+- [**722,781 npm downloads**](https://www.npmjs.com/package/faker) in the week of April 1st 2019 - April 7th 2019. Also, 1,095 npm packages require faker.js.
 
-As of March 2019, the GitHub repository is being watched by nearly 300 users, it has been favorited over 18.000 times and forked almost 1.500 times. The npm package has been downloaded 750.000 times in the week of March 8th 2019 – March 14th 2019 and over 1.000 other npm packages list it as a dependency (data from [**npm**](https://www.npmjs.com/package/faker)).
+## How important is it?
 
-**What is it good for?** 
+Testing is unfortunately not a very common activity when it comes to website creation. Faker fills a void in JS application testing by providing a multitude of operations that allow developers to simulate very large amounts of varied, realistic, country-specific inputs from users, and can save massive amounts of time when preparing tests. Beyond that, it can also be used for educational purposes.
 
-This library is very useful for application testing (automatic creation of unique user profiles can be helpful for unit and system tests) and the generation of huge data sets for educational or business purposes such as teaching data mining and statistics and evaluating big data oriented algorithms.
+## What is it good for?
 
-**What are the technologies involved?** 
+This library is very useful for application testing (automatic creation of unique user profiles or generation of random valid data is quite good for unit, load, stress and integration tests) and the generation of huge data sets for educational or business purposes such as teaching data mining and statistics and evaluating big data oriented algorithms.
 
-The library is written in JavaScript for Node.js, with no other dependencies. It can be used by any Node.js application. The API version can be accessed through the URL **http://faker.hook.io**.
+## What are the technologies involved?
 
-**Is the project in a development phase or maintenance/evolution phase?**
+The library is written in JavaScript and can be used for website and Node.js app testing, with no other dependencies. It can be used by any type of Node.js application. The API version can be accessed through the URL **http://faker.hook.io**.
+
+## Is the project in a development phase or maintenance/evolution phase?
 
 The project is currently in a maintenance/evolution phase (currently version 5.0.0 on GitHub and 4.1.0 in npm).
 
-**Are there many issues to fix?** 
+## Are there many issues to fix? 
 
-As of March 15th 2019, there are 145 open issues listed on the GitHub repository.
+As of April 8th 2019, there are 146 open issues listed on the GitHub repository.
 
-**Notes**
+## Notes
 
 We used the code present in the master branch of the official Faker.js GitHub repository, as it is more up-to-date and has implemented more features and bug fixes than the npm module version.
 
-**Issues**
+## Issues
 
 [**Issue #1 here**](https://github.com/chffUA/faker.js/wiki/E.164-phone-number-formats) -- [**Issue #2 here**](https://github.com/chffUA/faker.js/wiki/Image-providers) -- [**List of considered issues here**](https://github.com/chffUA/faker.js/wiki/Considered-issues)
