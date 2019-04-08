@@ -36,7 +36,7 @@ The proposed solution looks like this:
 
 ![](https://i.imgur.com/ohkkeLp.png)
 
-As such, to implement this feature, is necessary to modify these files once:
+As such, to implement this feature, it's necessary to modify these files once:
 - lib/index.js (**Faker** in the UML above)
 - lib/phone_number.js (**Phone** in the UML above)
 
