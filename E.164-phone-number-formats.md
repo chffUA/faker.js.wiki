@@ -36,6 +36,14 @@ The proposed solution looks like this:
 
 ![](https://i.imgur.com/ohkkeLp.png)
 
+As such, to implement this feature, is necessary to modify these files once:
+- lib/index.js (**Faker** in the UML above)
+- lib/phone_number.js (**Phone** in the UML above)
+
+For each locale, the following files must also be modified:
+- lib/locales/**\<locale>**/phone_number/index.js (**PhoneNumberFormats** in the UML above)
+- lib/locales/**\<locale>**/phone_number/local_international_formats.js (**LocalInternationalFormats** in the UML above. This file must be created)
+
 ## Fix source code
 
 The new files contain objects with the properties “local” and “international”, each being an array. The following list is for the **pt_PT** locale (available at **lib/locales/pt_PT/phone_number/local_international_formats.js**).
@@ -50,7 +58,11 @@ The Phone module implements a few extra functions, which can be directly called 
 
 ![](https://i.imgur.com/MoDMHCN.png)
 
-Some other tiny code changes were necessary in order to fully implement this feature. We only implemented this feature for some locales (**en_GB**, **en_US**, **pt_PT**, **pt_BR** and **es**), as we believe that at this stage the implementation of the feature for each locale would be trivial (add one line of code to phone_number/index.js and a list of phone formats for that country) but very time-consuming (over 40 locales). This is also the reason why the pull request may fail automated testing.
+Some other code changes were also necessary in order to fully implement this feature. 
+
+[**The full list of changes can be found here.**](https://github.com/Marak/faker.js/compare/master...chffUA:phone)
+
+We only implemented this feature for some locales (**en_GB**, **en_US**, **pt_PT**, **pt_BR** and **es**), as we believe that at this stage the implementation of the feature for each locale would be trivial (add one line of code to phone_number/index.js and a list of phone formats for that country) but very time-consuming (over 40 locales). This is also the reason why the pull request may fail automated testing.
 
 This fix also solved [**another minor bug that was somewhat related to phone number generation**](https://github.com/Marak/faker.js/issues/675).
 
@@ -61,3 +73,5 @@ The next code snippet shows the end result of our fix, using the United States l
 ## Pull request
 
 [**Available here.**](https://github.com/Marak/faker.js/pull/763)
+ 
+While the new feature works properly for the 5 locales we chose, automated testing doesn't like the fact that we didn't implement it for all supported locales.
