@@ -40,6 +40,12 @@ The proposed solution looks like this:
 
 ![](https://i.imgur.com/gYCEWQ2.png)
 
+To implement the feature, these files must be modified:
+- lib/image.js (**Image** in the UML above. **ImageProvider** must be created, not as its own class but as just a property of the **Image** object)
+- lib/image_providers/lorempixel.js (**Lorempixel** in the UML above)
+- lib/image_providers/unsplash.js (**Unsplash** in the UML above) 
+- lib/image_providers/thispersondoesnotexist.js (**Thispersondoesnotexist** in the UML above. This file must be created)
+
 ## Fix source code
 
 A new file for the third provider was created, with a structure very similar to that of the other two (**lib/image_providers/thispersondoesnotexist.js**). Each provider is responsible for generating URLs and handling options such as whether the connection should be http or https.
@@ -58,7 +64,11 @@ The **imageUrl( )** function in the Image module now uses the active provider’
 
 ![](https://i.imgur.com/OzoGmSZ.png)
 
-A few more small code changes were made for completeness and consistency. With our fix, the Image module is now usable in the following way.
+Some more code changes were made for completeness and consistency. 
+
+[**The full list of changes can be found here.**](https://github.com/Marak/faker.js/compare/master...chffUA:image)
+
+With our fix, the Image module is now usable in the following way.
 
 ![](https://i.imgur.com/FhALvLH.png)
 
