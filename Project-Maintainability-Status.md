@@ -1,0 +1,5 @@
+Using a scale from 1 (worst score) to 5 (best score).
+
+Knowledge Artifact|Quality Level
+:--|:--
+**Documentation**|3/5<br><br>**Reasoning:**<br>The [wiki](https://github.com/Marak/faker.js/wiki) details the bare minimum about each module, and fails to mention some of them. For those that it covers, it enumerates existing functions and provides a single example output for each of them. The [readme](https://github.com/Marak/faker.js/blob/master/Readme.md) does a better job at covering all existing modules and functions, but provides no examples or descriptions of what to expect.<br>In order to know all the possible output formats (for example, the phone number generator can return strings of numbers, numbers+symbols or numbers+letters) and how they differ for each locale, you may have to test functions multiple times, and sometimes check the source-code.<br><br>**Improvements:**<br>Update the wiki and provide an example for each output format that each function can return (if feasible). Alternatively, provide at least one example output for each locale and function, when the selected locale affects output.
